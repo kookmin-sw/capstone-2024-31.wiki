@@ -12,3 +12,7 @@
 --- 
 - [BE 기술 스택]()  
 - [사용한 기술 스택]()
+
+🚨 에러 노트
+---
+- [[BE, #2] 날짜 문자열 변환 오류로 인한 400 에러 발생](https://github.com/kookmin-sw/capstone-2024-31/wiki/%5BBE,-%232%5D-%EB%82%A0%EC%A7%9C-%EB%AC%B8%EC%9E%90%EC%97%B4-%EB%B3%80%ED%99%98-%EC%98%A4%EB%A5%98%EB%A1%9C-%EC%9D%B8%ED%95%9C-400-%EC%97%90%EB%9F%AC-%EB%B0%9C%EC%83%9D)
